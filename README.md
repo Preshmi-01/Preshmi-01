@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Bodunde Precious 
+aka Preshmi
 
-<!--
-**Preshmi-01/Preshmi-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### SOC Enthusiastic 
 
-Here are some ideas to get you started:
+> always studying, always shipping
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## > whoami
+
+```text
+$ cat about_me.txt
+
+name     : Bodunde Precious (Preshmi)
+role     : Aspiring SOC Analyst 
+focus    : Networking, Linus and Security basics 
+vibe     : learning in public, one day at a time
